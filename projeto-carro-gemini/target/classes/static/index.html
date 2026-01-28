@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Carros</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Garagem Gemini</h1>
+
+        <div class="form-group">
+            <input type="hidden" id="carroId">
+            <input type="text" id="modelo" placeholder="Modelo (ex: Civic)" required>
+            <input type="text" id="marca" placeholder="Marca (ex: Honda)" required>
+            <input type="number" id="ano" placeholder="Ano (ex: 2022)" required>
+            
+            <button class="btn-save" onclick="salvarCarro()">Salvar</button>
+            <button class="btn-cancel" id="btnCancel" onclick="limparFormulario()">Cancelar</button>
+        </div>
+
+        <table id="tabelaCarros">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Modelo</th>
+                    <th>Marca</th>
+                    <th>Ano</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
